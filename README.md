@@ -2,6 +2,10 @@
 
 Some institute networks log you out often, sometimes every 30 minutes. This small Windows tool logs you back in with your own account, so you don't have to do it by hand.
 
+## Download
+
+**[Download for Windows (ZIP)](https://github.com/ravisaini20/fortigate-autologin/releases/latest/download/FortiGate-AutoLogin.zip)** or [the setup file only](https://github.com/ravisaini20/fortigate-autologin/releases/latest/download/FortiGate-AutoLogin-Setup.cmd)
+
 ## Before you use it
 
 I made this for my own use and am sharing it in case it helps others.
@@ -27,7 +31,7 @@ If the login page does not use HTTPS, your password travels unencrypted, just as
 
 Needs Windows 10 or 11.
 
-1. Download and run `FortiGate-AutoLogin-Setup.cmd`.
+1. [Download the ZIP](https://github.com/ravisaini20/fortigate-autologin/releases/latest/download/FortiGate-AutoLogin.zip), extract it and run `FortiGate-AutoLogin-Setup.cmd`.
 2. Check the login page. If it was not found, paste its address.
 3. Enter your user ID and password, then click **Save**.
 
@@ -43,7 +47,11 @@ Run `uninstall.cmd` in `%USERPROFILE%\autologin-script`. This also deletes the s
 - Pages that ask you to accept terms before the login form
 - Firewalls other than FortiGate
 
-## Build
+## Open source
+
+All the code is in [`src`](https://github.com/ravisaini20/fortigate-autologin/tree/main/src), so you can read exactly what it does. It is free to use, change and share under the [MIT License](LICENSE).
+
+### Build it yourself
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File src\build.ps1
