@@ -6,6 +6,8 @@ Some institute networks (like IITs/NITs/IACS/CSIR/ICMR/Universities) log you out
 
 **[Download for Windows (ZIP)](https://github.com/ravisaini20/fortigate-autologin/releases/latest/download/FortiGate-AutoLogin.zip)** or [the setup file only](https://github.com/ravisaini20/fortigate-autologin/releases/latest/download/FortiGate-AutoLogin-Setup.cmd)
 
+Both files are also available under [Releases](https://github.com/ravisaini20/fortigate-autologin/releases).
+
 ## Before you use it
 
 I made this for my own use and am sharing it in case it helps others.
