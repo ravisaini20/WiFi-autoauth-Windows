@@ -1,12 +1,12 @@
-# FortiGate AutoLogin
+# WiFi autoauth-Windows
 
 Some institute networks (like IITs/NITs/IACS/CSIR/ICMR/Universities) log you out often, sometimes every 30 minutes. This small Windows tool logs you back in with your own account, so you don't have to do it by hand.
 
 ## Download
 
-**[Download for Windows (ZIP)](https://github.com/ravisaini20/fortigate-autologin/releases/latest/download/FortiGate-AutoLogin.zip)** or [the setup file only](https://github.com/ravisaini20/fortigate-autologin/releases/latest/download/FortiGate-AutoLogin-Setup.cmd)
+**[Download for Windows (ZIP)](https://github.com/ravisaini20/WiFi-autoauth-Windows/releases/latest/download/FortiGate-AutoLogin.zip)** or [the setup file only](https://github.com/ravisaini20/WiFi-autoauth-Windows/releases/latest/download/FortiGate-AutoLogin-Setup.cmd)
 
-Both files are also available under [Releases](https://github.com/ravisaini20/fortigate-autologin/releases).
+Both files are also available under [Releases](https://github.com/ravisaini20/WiFi-autoauth-Windows/releases).
 
 ## Before you use it
 
@@ -33,7 +33,7 @@ If the login page does not use HTTPS, your password travels unencrypted, just as
 
 Needs Windows 10 or 11.
 
-1. [Download the ZIP](https://github.com/ravisaini20/fortigate-autologin/releases/latest/download/FortiGate-AutoLogin.zip), extract it and run `FortiGate-AutoLogin-Setup.cmd`.
+1. [Download the ZIP](https://github.com/ravisaini20/WiFi-autoauth-Windows/releases/latest/download/FortiGate-AutoLogin.zip), extract it and run `FortiGate-AutoLogin-Setup.cmd`.
 2. Check the login page. If it was not found, paste its address.
 3. Enter your user ID and password, then click **Save**.
 
@@ -51,5 +51,5 @@ Run `uninstall.cmd` in `%USERPROFILE%\autologin-script`. This also deletes the s
 
 ## Open source
 
-All the code is in [`src`](https://github.com/ravisaini20/fortigate-autologin/tree/main/src), so you can read exactly what it does. It is free to use under the [MIT License](LICENSE).
+All the code is in [`src`](https://github.com/ravisaini20/WiFi-autoauth-Windows/tree/main/src), so you can read exactly what it does. It is free to use under the [MIT License](LICENSE).
 
