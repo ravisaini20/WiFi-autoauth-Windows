@@ -1,6 +1,6 @@
 # FortiGate AutoLogin
 
-Some institute networks log you out often, sometimes every 30 minutes. This small Windows tool logs you back in with your own account, so you don't have to do it by hand.
+Some institute networks (like IITs/NITs/IACS/CSIR/ICMR/Universities) log you out often, sometimes every 30 minutes. This small Windows tool logs you back in with your own account, so you don't have to do it by hand.
 
 ## Download
 
@@ -12,7 +12,7 @@ I made this for my own use and am sharing it in case it helps others.
 
 - **Check your institute's rules first.** Use it only if they allow automatic login. If you are not sure, ask your IT team.
 - Use only your own account.
-- Your PC stays logged in under your ID, so lock it when you step away.
+- Your PC stays logged in under your ID, so lock it (Win + L) when you step away.
 - It comes with no warranty. You are responsible for how you use it.
 
 This project is not affiliated with Fortinet.
@@ -45,14 +45,9 @@ Run `uninstall.cmd` in `%USERPROFILE%\autologin-script`. This also deletes the s
 
 - OTP, CAPTCHA, or Google/Microsoft sign-in
 - Pages that ask you to accept terms before the login form
-- Firewalls other than FortiGate
+- Firewalls other than FortiGate (have not tried)
 
 ## Open source
 
-All the code is in [`src`](https://github.com/ravisaini20/fortigate-autologin/tree/main/src), so you can read exactly what it does. It is free to use, change and share under the [MIT License](LICENSE).
+All the code is in [`src`](https://github.com/ravisaini20/fortigate-autologin/tree/main/src), so you can read exactly what it does. It is free to use under the [MIT License](LICENSE).
 
-### Build it yourself
-
-```powershell
-powershell -ExecutionPolicy Bypass -File src\build.ps1
-```
